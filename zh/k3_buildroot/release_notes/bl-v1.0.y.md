@@ -4,6 +4,19 @@ sidebar_position: 1
 
 # Buildroot 1.0
 
+## v1.0.11 更新说明
+
+发布日期：2026-12-08
+
+### 主要更新
+
+- 支持 K3 CPU DVFS 调频与 A100 集群 CPPC 驱动，并新增 ai_cpus 启动参数指定 AI 核心
+- 支持 ACPI 下 GPU、VPU、DPU/DP1、GMAC、eSPI 总线与 PS/2 键盘等主要外设枚举
+- 支持 OP-TEE UFS RPMB 安全存储读写及 fastboot 烧写 EC 固件
+- 修复 K3 上 RVV 向量指令的部分存储问题及 CCIC 摄像头采集异常
+- 修复 stmmac 网口休眠唤醒丢包及 UFS 读写未等待落盘的问题
+- 优化启动速度与电源树配置，USB、GMAC 及 UFS 启用异步探测加快开机
+
 ## v1.0.10 更新说明
 
 发布日期：2026-10-22
