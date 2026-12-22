@@ -235,9 +235,10 @@ fastboot oem config:flush
 | DCDC 料号 | 写入型号 | 对应板型 |
 |---|---|---|
 | mpq8655 | mpq8655 | com260 / deb1 / evb / dc_board / com260_kit_v20 / gemini_c0 / gemini_c1 |
-| tda38740 | tda38740 | evb2-1 |
+| tda38740 | tda38740 | evb2-1 / k3_com260_ifx / k3_com260_ifx2 / k3_com260_ifx_tq / k3_com260_kit_v02|
 | is6615a | is6615a | evb2-2 |
-| au4562 | au4562 | pico-itx |
+| au4562（2相分离） | au4562 | pico-itx |
+| au4562（2相合并） | au4562_2p0 | k3_BS01DCMA |
 
 ```bash
 fastboot oem config:write pmic_type@eeprom:mpq8655
