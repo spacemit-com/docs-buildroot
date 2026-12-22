@@ -341,3 +341,11 @@ fastboot oem config:write SecondBootDev@eeprom:SSD
 | USB | USB → UFS → NVME → emmc |
 | PXE | 通过 PXE 服务器启动（服务器 IP 在 env 中指定） |
 | PXE@\<IP\> | 通过 PXE 服务器启动（服务器 IP 通过参数指定） |
+
+此外，如果板子上有多个SSD，可以指定SSD的devnum，比如：
+
+```
+=> tlv_eeprom read
+=> tlv_eeprom set 0x83 SSD2
+=> tlv_eeprom write
+```

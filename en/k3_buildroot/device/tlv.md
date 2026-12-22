@@ -341,3 +341,11 @@ The supported boot media and corresponding boot orders are as follows:
 | USB | USB -> UFS -> NVME -> emmc |
 | PXE | Boot from a PXE server (server IP specified in the environment) |
 | PXE@\<IP\> | Boot from a PXE server (server IP specified as a parameter) |
+
+More over, if there are multiple SSDs on board then devnum could be specified:
+
+```
+=> tlv_eeprom read
+=> tlv_eeprom set 0x83 SSD2
+=> tlv_eeprom write
+```
