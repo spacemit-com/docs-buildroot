@@ -235,9 +235,10 @@ Different board types use different DCDCs to supply the core power rail. Identif
 | DCDC Part Number | Programmed Model | Applicable Board Type |
 | - | - | - |
 | mpq8655 | mpq8655 | com260 / deb1 / evb / dc_board / com260_kit_v20 / gemini_c0 / gemini_c1 |
-| tda38740 | tda38740 | evb2-1 |
+| tda38740 | tda38740 | evb2-1 / k3_com260_ifx / k3_com260_ifx2 / k3_com260_ifx_tq / k3_com260_kit_v02|
 | is6615a | is6615a | evb2-2 |
-| au4562 | au4562 | pico-itx |
+| au4562 (2-phase split) | au4562 | pico-itx |
+| au4562 (2-phase combined) | au4562_2p0 | k3_BS01DCMA |
 
 ```bash
 fastboot oem config:write pmic_type@eeprom:mpq8655
@@ -341,3 +342,11 @@ The supported boot media and corresponding boot orders are as follows:
 | USB | USB -> UFS -> NVME -> emmc |
 | PXE | Boot from a PXE server (server IP specified in the environment) |
 | PXE@\<IP\> | Boot from a PXE server (server IP specified as a parameter) |
+
+More over, if there are multiple SSDs on board then devnum could be specified:
+
+```
+=> tlv_eeprom read
+=> tlv_eeprom set 0x83 SSD2
+=> tlv_eeprom write
+```
