@@ -21,14 +21,14 @@
 /en/**/esos/esos_dev_guide.md @ljysy @LittlepigNellJ
 
 # ESOS drivers
-/zh/**/esos/esos_driver/gpio.md @LittlepigNellJ @TroyMitchell911
-/en/**/esos/esos_driver/gpio.md @LittlepigNellJ @TroyMitchell911
+/zh/**/esos/esos_driver/gpio.md @LittlepigNellJ @troy-mitchell
+/en/**/esos/esos_driver/gpio.md @LittlepigNellJ @troy-mitchell
 
-/zh/**/esos/esos_driver/pwm.md @LittlepigNellJ @TroyMitchell911
-/en/**/esos/esos_driver/pwm.md @LittlepigNellJ @TroyMitchell911
+/zh/**/esos/esos_driver/pwm.md @LittlepigNellJ @troy-mitchell
+/en/**/esos/esos_driver/pwm.md @LittlepigNellJ @troy-mitchell
 
-/zh/**/esos/esos_driver/pinctrl.md @george-hu-spacemit @TroyMitchell911
-/en/**/esos/esos_driver/pinctrl.md @george-hu-spacemit @TroyMitchell911
+/zh/**/esos/esos_driver/pinctrl.md @george-hu-spacemit @troy-mitchell
+/en/**/esos/esos_driver/pinctrl.md @george-hu-spacemit @troy-mitchell
 
 /zh/**/esos/esos_driver/i2c.md @yhd0727 @ljysy
 /en/**/esos/esos_driver/i2c.md @yhd0727 @ljysy
@@ -42,8 +42,8 @@
 /zh/**/esos/esos_driver/rcan.md @LittlepigNellJ @yhd0727
 /en/**/esos/esos_driver/rcan.md @LittlepigNellJ @yhd0727
 
-/zh/**/esos/esos_driver/ruart.md @yhd0727 @TroyMitchell911
-/en/**/esos/esos_driver/ruart.md @yhd0727 @TroyMitchell911
+/zh/**/esos/esos_driver/ruart.md @yhd0727 @troy-mitchell
+/en/**/esos/esos_driver/ruart.md @yhd0727 @troy-mitchell
 
 /zh/**/esos/esos_driver/rgmac.md @george-hu-spacemit @1024panda
 /en/**/esos/esos_driver/rgmac.md @george-hu-spacemit @1024panda
@@ -70,20 +70,20 @@
 
 # peripheral drivers
 
-/zh/**/device/peripheral_driver/01-PINCTRL.md @george-hu-spacemit @TroyMitchell911
-/en/**/device/peripheral_driver/01-PINCTRL.md @george-hu-spacemit @TroyMitchell911
+/zh/**/device/peripheral_driver/01-PINCTRL.md @george-hu-spacemit @troy-mitchell
+/en/**/device/peripheral_driver/01-PINCTRL.md @george-hu-spacemit @troy-mitchell
 
-/zh/**/device/peripheral_driver/02-GPIO.md @george-hu-spacemit @TroyMitchell911
-/en/**/device/peripheral_driver/02-GPIO.md @george-hu-spacemit @TroyMitchell911
+/zh/**/device/peripheral_driver/02-GPIO.md @george-hu-spacemit @troy-mitchell
+/en/**/device/peripheral_driver/02-GPIO.md @george-hu-spacemit @troy-mitchell
 
-/zh/**/device/peripheral_driver/03-PWM.md @yhd0727 @TroyMitchell911
-/en/**/device/peripheral_driver/03-PWM.md @yhd0727 @TroyMitchell911
+/zh/**/device/peripheral_driver/03-PWM.md @yhd0727 @troy-mitchell
+/en/**/device/peripheral_driver/03-PWM.md @yhd0727 @troy-mitchell
 
 /zh/**/device/peripheral_driver/04-IR-RX.md @LittlepigNellJ @yhd0727
 /en/**/device/peripheral_driver/04-IR-RX.md @LittlepigNellJ @yhd0727
 
-/zh/**/device/peripheral_driver/05-UART.md @yhd0727 @TroyMitchell911
-/en/**/device/peripheral_driver/05-UART.md @yhd0727 @TroyMitchell911
+/zh/**/device/peripheral_driver/05-UART.md @yhd0727 @troy-mitchell
+/en/**/device/peripheral_driver/05-UART.md @yhd0727 @troy-mitchell
 
 /zh/**/device/peripheral_driver/06-I2C.md @yhd0727 @ljysy
 /en/**/device/peripheral_driver/06-I2C.md @yhd0727 @ljysy
