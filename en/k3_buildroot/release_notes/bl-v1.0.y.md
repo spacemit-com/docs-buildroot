@@ -4,6 +4,19 @@ sidebar_position: 1
 
 # Buildroot 1.0
 
+## v1.0.11 Release Notes
+
+Release Date: 2026-12-08
+
+### Major Updates
+
+- Added CPU DVFS frequency scaling support for K3 and a CPPC driver for the A100 cluster; added the `ai_cpus` boot parameter to specify AI cores.
+- Added ACPI enumeration support for major peripherals, including GPU, VPU, DPU/DP1, GMAC, eSPI, and PS/2 keyboards.
+- Added OP-TEE UFS RPMB secure-storage read/write support and fastboot flashing of EC firmware.
+- Fixed partial storage issues with RVV vector instructions on K3 and an issue with CCIC camera capture.
+- Fixed packet loss when the stmmac network interface resumes from suspend and an issue where UFS writes did not wait for data to be flushed to storage.
+- Improved boot speed and power-tree configuration; enabled asynchronous probing for USB, GMAC, and UFS to accelerate boot.
+
 ## v1.0.10 Release Notes
 
 Release Date: 2026-10-22
