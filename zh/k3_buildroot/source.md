@@ -84,6 +84,7 @@ manifests 仓库的 main 分支定义了不同版本的 `manifest.xml`，xml 文
 | 版本 | `manifest.xml` | 分支 |
 | ---- | ------------- | ------------ |
 | v1.0 | `k3-br-v1.0.y.xml` | `k3-br-v1.0.y` |
+| v1.1 | `k3-br-v1.1.y.xml` | `k3-br-v1.1.y` |
 
 
 ### 下载代码
