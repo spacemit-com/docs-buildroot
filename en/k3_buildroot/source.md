@@ -86,6 +86,7 @@ The `main` branch of the `manifests` repository defines the `manifest.xml` files
 | Version | `manifest.xml` | Branch |
 | ---- | ------------- | ------------ |
 | v1.0 | `k3-br-v1.0.y.xml` | `k3-br-v1.0.y` |
+| v1.1 | `k3-br-v1.1.y.xml` | `k3-br-v1.1.y` |
 
 
 ### Download the Code
