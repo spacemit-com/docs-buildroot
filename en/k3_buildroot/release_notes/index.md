@@ -4,4 +4,5 @@ sidebar_position: 4
 
 The following release notes are available for Buildroot versions:
 
-- [Buildroot 1.0 Release Notes](bl-v1.0.y.md) [Long-Term Support Release]
+- [Buildroot 1.1 Release Notes](bl-v1.1.y.md) [Long-Term Support Release]
+- [Previous Releases](history/index.md)
