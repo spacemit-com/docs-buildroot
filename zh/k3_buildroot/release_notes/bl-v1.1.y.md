@@ -16,4 +16,3 @@ sidebar_position: 1
 - 修复 DP 显示异步电源管理导致的点亮异常
 - 修复 QSPI 引脚上下拉与 BROM 一致性问题
 - 修复第二启动介质为USB时，板子插入USB设备烧录速度异常问题
-- 修复opesnbi debian 安装脚本未上报固件写入失败的问题
